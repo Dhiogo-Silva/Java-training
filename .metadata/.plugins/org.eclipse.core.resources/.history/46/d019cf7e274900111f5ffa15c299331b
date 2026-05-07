@@ -1,0 +1,18 @@
+package Master;
+
+public class Cliente {
+		
+		public String nome;
+		public String email;
+	
+		
+		public Cliente(String nome, String email) {
+			super();
+			this.nome = nome;
+			this.email = email;
+		}
+		
+		
+		
+		
+}

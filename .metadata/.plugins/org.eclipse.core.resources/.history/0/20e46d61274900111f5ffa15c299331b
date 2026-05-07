@@ -1,0 +1,17 @@
+package Master;
+
+public class Dia10 {
+
+	public static void main(String[] args) {
+		
+		String nome = "Dhiogo";
+		String email = "Dhiogo@teste";
+		
+		Cliente newCliente = new Cliente(nome, email);
+		
+		System.out.println(newCliente.getNome());
+		System.out.println(newCliente.getEmail());
+		
+	}
+
+}

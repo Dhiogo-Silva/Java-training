@@ -1,0 +1,8 @@
+package Master;
+
+public class Cliente {
+		
+		String nome, email;
+
+		
+}

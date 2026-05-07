@@ -1,0 +1,20 @@
+package Master;
+
+public class Dia7 {
+
+	public static void main(String[] args) {
+		
+		
+
+	}
+	
+	public static String realizarLogin(String usuario, String senha) {
+		
+		if (usuario.equals("admin") && senha.equals("1234")) {
+			return "Login realizado com sucesso";
+		} else {
+			return "Usuário ou senha incorretos";
+		}
+	}
+
+}
